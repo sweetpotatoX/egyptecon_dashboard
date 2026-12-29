@@ -2,7 +2,7 @@
 
 A Dash-powered dashboard that tracks Egypt's key economic indicators with near real-time updates and an interactive UI.
 
-**Live Demo:** https://egyptecon.abdelrahmanbahaa.me/
+Runs locally via Docker Compose (see below).
 
 ## Highlights
 
@@ -11,11 +11,6 @@ A Dash-powered dashboard that tracks Egypt's key economic indicators with near r
 - EGX30 index live (best-effort, unofficial source)
 - PDF report export
 - Dockerized for easy local and server deployment
-
-## Screenshots and GIFs
-
-![Dashboard overview](docs/assets/dashboard.png)
-![Live updates](docs/assets/live-demo.gif)
 
 ## Tech Stack
 
